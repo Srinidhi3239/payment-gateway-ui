@@ -33,3 +33,7 @@ I chose **Zustand** over Redux Toolkit because it requires minimal boilerplate, 
 ## Assumptions Made
 - The mock gateway runs entirely on the frontend with randomized outcomes and simulated network delays.
 - Card validation checks prefix and digit length rather than running a Luhn checksum algorithm.
+
+## Live Links
+* **Live Application:** https://payment-gateway-ui-red.vercel.app
+* **GitHub Repository:** https://github.com/Srinidhi3239/payment-gateway-ui
